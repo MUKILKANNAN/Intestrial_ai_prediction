@@ -1,0 +1,25 @@
+# TSM Smart Power Monitor project requirements
+#
+# Runtime:
+# - Node.js 20 or newer
+# - npm 10 or newer
+#
+# Install JavaScript dependencies with:
+# npm install
+#
+# Application dependencies are declared in package.json:
+# - react
+# - react-dom
+# - recharts
+# - lucide-react
+#
+# Development dependencies are also declared in package.json:
+# - vite
+# - @vitejs/plugin-react
+# - eslint
+# - eslint-plugin-react-hooks
+# - eslint-plugin-react-refresh
+cd "C:\Users\Sanjai Krishnan\OneDrive\Desktop\TSM_PRO\tsm-smart-power-monitor"
+npm install
+npm install recharts lucide-react
+npm run dev

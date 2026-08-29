@@ -1,0 +1,846 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #07111f;
+  color: #ffffff;
+}
+
+button {
+  font-family: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+
+  background:
+    radial-gradient(
+      circle at 70% 10%,
+      rgba(0, 168, 232, 0.12),
+      transparent 35%
+    ),
+    #07111f;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+
+  padding: 28px 18px;
+
+  background: #081522;
+
+  border-right: 1px solid
+    rgba(0, 229, 255, 0.12);
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* LOGO */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 8px;
+
+  margin-bottom: 45px;
+}
+
+.logo-icon {
+  width: 46px;
+  height: 46px;
+
+  border-radius: 13px;
+
+  background: #00a8e8;
+
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow:
+    0 0 20px rgba(0, 168, 232, 0.25);
+}
+
+.logo h2 {
+  font-size: 22px;
+}
+
+.logo span {
+  font-size: 10px;
+  color: #8fa7ba;
+}
+
+
+/* MENU */
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu button {
+  border: none;
+
+  background: transparent;
+
+  color: #8fa7ba;
+
+  padding: 15px;
+
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+
+  text-align: left;
+
+  transition: 0.2s;
+}
+
+.menu button:hover {
+  background: rgba(0, 168, 232, 0.12);
+
+  color: white;
+}
+
+.menu button.active {
+  background:
+    linear-gradient(
+      90deg,
+      #0077b6,
+      #00a8e8
+    );
+
+  color: white;
+
+  box-shadow:
+    0 5px 20px
+    rgba(0, 168, 232, 0.2);
+}
+
+
+/* SYSTEM STATUS */
+
+.system-status {
+  margin-top: auto;
+
+  padding: 15px;
+
+  border-radius: 14px;
+
+  background:
+    rgba(255, 255, 255, 0.04);
+
+  display: flex;
+
+  gap: 10px;
+
+  align-items: center;
+}
+
+.system-status strong {
+  display: block;
+
+  font-size: 12px;
+}
+
+.system-status small {
+  color: #71879a;
+
+  font-size: 10px;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+
+  background: #22c55e;
+
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 10px #22c55e;
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.content {
+  flex: 1;
+
+  min-width: 0;
+}
+
+.page {
+  padding: 45px;
+
+  max-width: 1500px;
+
+  margin: auto;
+}
+
+
+/* HEADER */
+
+.page-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+
+  margin-bottom: 35px;
+}
+
+.small-title {
+  color: #00e5ff;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 8px;
+}
+
+.page-header h1 {
+  font-size: 36px;
+
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: #8fa7ba;
+}
+
+
+/* LIVE */
+
+.live-badge {
+  background:
+    rgba(34, 197, 94, 0.08);
+
+  color: #4ade80;
+
+  border: 1px solid
+    rgba(34, 197, 94, 0.3);
+
+  border-radius: 30px;
+
+  padding: 10px 17px;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.live-badge span {
+  display: inline-block;
+
+  width: 7px;
+  height: 7px;
+
+  background: #22c55e;
+
+  border-radius: 50%;
+
+  margin-right: 7px;
+
+  box-shadow:
+    0 0 8px #22c55e;
+}
+
+
+/* =========================
+   METRIC CARDS
+========================= */
+
+.metrics-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 20px;
+}
+
+.metric-card {
+  min-height: 150px;
+
+  padding: 28px;
+
+  border-radius: 22px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 24px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #0d2638,
+      #0b1b2a
+    );
+
+  border: 1px solid
+    rgba(0, 229, 255, 0.1);
+
+  box-shadow:
+    0 15px 40px
+    rgba(0, 0, 0, 0.25);
+
+  transition: 0.25s;
+}
+
+.metric-card:hover {
+  transform: translateY(-4px);
+
+  border-color:
+    rgba(0, 229, 255, 0.25);
+
+  box-shadow:
+    0 15px 40px
+    rgba(0, 229, 255, 0.08);
+}
+
+.metric-card.frequency {
+  grid-column: span 2;
+}
+
+
+/* ICON */
+
+.metric-icon {
+  width: 65px;
+  height: 65px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.voltage .metric-icon {
+  color: #ffd60a;
+}
+
+.current .metric-icon {
+  color: #00e5ff;
+}
+
+.power .metric-icon {
+  color: #ff6b6b;
+}
+
+.energy .metric-icon {
+  color: #22c55e;
+}
+
+.frequency .metric-icon {
+  color: #a78bfa;
+}
+
+
+/* VALUE */
+
+.metric-info h3 {
+  font-size: 13px;
+
+  margin-bottom: 8px;
+
+  color: #c7d4df;
+}
+
+.metric-value {
+  font-size: 32px;
+
+  font-weight: 700;
+}
+
+.metric-value span {
+  font-size: 15px;
+
+  color: #8fa7ba;
+
+  margin-left: 5px;
+
+  font-weight: 500;
+}
+
+
+/* =========================
+   INFORMATION CARDS
+========================= */
+
+.info-section {
+  margin-top: 25px;
+
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 20px;
+}
+
+.info-card {
+  background: #0d1b2a;
+
+  border: 1px solid
+    rgba(0, 229, 255, 0.08);
+
+  border-radius: 20px;
+
+  padding: 25px;
+}
+
+.info-card h2 {
+  font-size: 17px;
+
+  margin-bottom: 20px;
+}
+
+
+/* STATUS ROW */
+
+.status-row {
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 13px 0;
+
+  border-bottom: 1px solid
+    rgba(255, 255, 255, 0.06);
+
+  font-size: 13px;
+}
+
+.normal {
+  color: #22c55e;
+}
+
+
+/* QUALITY */
+
+.quality-meter {
+  display: flex;
+
+  gap: 20px;
+
+  align-items: center;
+}
+
+.quality-circle {
+  width: 90px;
+
+  height: 90px;
+
+  border-radius: 50%;
+
+  border: 7px solid #22c55e;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-weight: 800;
+
+  font-size: 20px;
+
+  box-shadow:
+    0 0 20px
+    rgba(34, 197, 94, 0.15);
+}
+
+.quality-meter h3 {
+  margin-bottom: 7px;
+}
+
+.quality-meter p {
+  color: #71879a;
+
+  font-size: 12px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================
+   DAILY RECORDS
+========================= */
+
+.date-box {
+  padding: 11px 17px;
+
+  background:
+    rgba(0, 168, 232, 0.12);
+
+  border:
+    1px solid
+    rgba(0, 168, 232, 0.3);
+
+  border-radius: 10px;
+
+  color: #00e5ff;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+
+/* SUMMARY */
+
+.summary-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 18px;
+
+  margin-bottom: 25px;
+}
+
+.summary-card {
+  padding: 22px;
+
+  background: #0d1b2a;
+
+  border-radius: 17px;
+
+  border:
+    1px solid
+    rgba(0, 229, 255, 0.08);
+}
+
+.summary-card span {
+  display: block;
+
+  font-size: 10px;
+
+  color: #71879a;
+
+  margin-bottom: 10px;
+}
+
+.summary-card strong {
+  font-size: 25px;
+}
+
+
+/* =========================
+   CHARTS
+========================= */
+
+.charts-grid {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 20px;
+}
+
+.chart-card {
+  background: #0d1b2a;
+
+  border:
+    1px solid
+    rgba(0, 229, 255, 0.08);
+
+  border-radius: 20px;
+
+  padding: 25px;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+.chart-title {
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-bottom: 20px;
+}
+
+.chart-title h2 {
+  font-size: 17px;
+}
+
+.chart-title p {
+  color: #71879a;
+
+  font-size: 11px;
+
+  margin-top: 5px;
+}
+
+.chart-title strong {
+  color: #00e5ff;
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+.table-card {
+  margin-top: 25px;
+
+  background: #0d1b2a;
+
+  border:
+    1px solid
+    rgba(0, 229, 255, 0.08);
+
+  border-radius: 20px;
+
+  padding: 25px;
+}
+
+.table-header h2 {
+  font-size: 17px;
+}
+
+.table-header p {
+  color: #71879a;
+
+  font-size: 11px;
+
+  margin-top: 5px;
+
+  margin-bottom: 20px;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+
+  font-size: 10px;
+
+  color: #71879a;
+
+  padding: 14px;
+
+  border-bottom:
+    1px solid
+    rgba(255, 255, 255, 0.08);
+}
+
+td {
+  padding: 15px;
+
+  font-size: 13px;
+
+  border-bottom:
+    1px solid
+    rgba(255, 255, 255, 0.05);
+}
+
+tr:hover {
+  background:
+    rgba(0, 168, 232, 0.08);
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 900px) {
+
+  .sidebar {
+    width: 80px;
+
+    padding: 20px 10px;
+  }
+
+  .logo-text {
+    display: none;
+  }
+
+  .menu button {
+    justify-content: center;
+
+    font-size: 0;
+  }
+
+  .system-status {
+    display: none;
+  }
+
+  .page {
+    padding: 25px;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-card.frequency {
+    grid-column: span 1;
+  }
+
+  .info-section {
+    grid-template-columns: 1fr;
+  }
+
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: span 1;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .page {
+    padding: 18px;
+  }
+
+  .page-header h1 {
+    font-size: 27px;
+  }
+
+  .metric-card {
+    padding: 20px;
+  }
+
+  .metric-value {
+    font-size: 27px;
+  }
+
+  .page-header {
+    gap: 15px;
+  }
+
+  /* =========================
+   MONTHLY ANALYTICS
+========================= */
+
+.summary-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.summary-sub {
+  display: block;
+  margin-top: 8px;
+  color: #60788c;
+  font-size: 10px;
+}
+
+
+/* INSIGHT CARD */
+
+.insight-card {
+  margin-top: 25px;
+
+  padding: 20px 25px;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 168, 232, 0.12),
+      rgba(0, 229, 255, 0.04)
+    );
+
+  border:
+    1px solid
+    rgba(0, 229, 255, 0.15);
+
+  border-radius: 18px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+}
+
+.insight-icon {
+  width: 48px;
+  height: 48px;
+
+  border-radius: 12px;
+
+  background: rgba(0, 168, 232, 0.15);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 22px;
+}
+
+.insight-card h3 {
+  font-size: 14px;
+
+  margin-bottom: 6px;
+}
+
+.insight-card p {
+  color: #8fa7ba;
+
+  font-size: 12px;
+
+  line-height: 1.6;
+}
+
+}
